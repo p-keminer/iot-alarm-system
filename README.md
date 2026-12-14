@@ -115,7 +115,8 @@ RFID-UIDs, WLAN-Daten, Token, HMAC-Secrets, Passwörter, PINs und Laufzeitdaten 
 
 ## Lizenz
 
-Projekt-eigene Inhalte stehen unter der [MIT-Lizenz](LICENSE.md); Drittmaterial behält seine jeweiligen Rechte.
+Projekt-eigene Inhalte stehen unter der [MIT-Lizenz](LICENSE). Drittmaterial behält seine jeweiligen Rechte.
+Eine [deutsche Übersetzung](docs/license-de.md) dient der Information.
 
 <div align="center">
 
@@ -231,7 +232,8 @@ RFID UIDs, WiFi credentials, tokens, HMAC secrets, passwords, PINs, and runtime 
 
 ## License
 
-Project-owned content uses the [MIT License](LICENSE.md); third-party material retains its respective rights.
+Project-owned content uses the [MIT License](LICENSE). Third-party material retains its respective rights.
+A [German translation](docs/license-de.md) is available for reference.
 
 <div align="center">
 
