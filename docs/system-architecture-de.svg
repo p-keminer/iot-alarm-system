@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="930" viewBox="0 0 600 930" role="img" aria-labelledby="title desc" xml:lang="de">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="911" viewBox="0 0 600 911" role="img" aria-labelledby="title desc" xml:lang="de">
   <title id="title">Systemarchitektur der Alarmanlage</title>
   <desc id="desc">Der Uno steuert den Alarm lokal. Zwei ESP8266 tauschen Alarmzustände und Bestätigungen aus. Das Dashboard erreicht den Uno über den Monitor und die ESPs über die PHP-API.</desc>
   <defs>
@@ -6,7 +6,7 @@
     <marker id="debug" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#006757"/></marker>
     <marker id="neutral" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#4d6176"/></marker>
   </defs>
-  <rect x="1" y="1" width="598" height="928" rx="14" fill="#f6f8fa" stroke="#c5d0dc"/>
+  <rect x="1" y="1" width="598" height="909" rx="14" fill="#f6f8fa" stroke="#c5d0dc"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="27" y="42" font-size="26" fill="#172b44" font-weight="700">Systemarchitektur der Alarmanlage</text>
     <path d="M 27 60 H 573" stroke="#c5d0dc"/>
@@ -35,7 +35,7 @@
     <rect x="27" y="225" width="240" height="90" rx="9" fill="#ffffff" stroke="#8facc5" stroke-width="1.5"/>
     <text x="147.0" y="253.0" font-size="21" fill="#172b44" font-weight="700" text-anchor="middle">Elegoo Uno R3</text>
     <text x="147.0" y="277.0" font-size="18" fill="#394f65" text-anchor="middle">Lokale Alarm-FSM</text>
-    <text x="147.0" y="301.0" font-size="18" fill="#394f65" text-anchor="middle">EEPROM · CRC</text>
+    <text x="147.0" y="301.0" font-size="18" fill="#394f65" text-anchor="middle">EEPROM (CRC)</text>
     <rect x="329" y="232" width="242" height="73" rx="9" fill="#ffffff" stroke="#8facc5" stroke-width="1.5"/>
     <text x="450.0" y="263.5" font-size="21" fill="#172b44" font-weight="700" text-anchor="middle">Lokaler Alarm</text>
     <text x="450.0" y="287.5" font-size="18" fill="#394f65" text-anchor="middle">Summer und LEDs</text>
@@ -58,10 +58,10 @@
     <rect x="335" y="413" width="225" height="71" rx="9" fill="#ffffff" stroke="#7cae9f" stroke-width="1.5"/>
     <text x="447.5" y="443.5" font-size="21" fill="#172b44" font-weight="700" text-anchor="middle">iot-alarm-monitor</text>
     <text x="447.5" y="467.5" font-size="18" fill="#394f65" text-anchor="middle">Pi-Kamera (optional)</text>
-    <text x="433" y="507" font-size="16" fill="#006757">IPC · Unix-Socket</text>
+    <text x="433" y="507" font-size="16" fill="#006757">IPC (Unix-Socket)</text>
     <rect x="335" y="518" width="225" height="71" rx="9" fill="#ffffff" stroke="#7cae9f" stroke-width="1.5"/>
     <text x="447.5" y="548.5" font-size="21" fill="#172b44" font-weight="700" text-anchor="middle">PHP-API / Dashboard</text>
-    <text x="447.5" y="572.5" font-size="18" fill="#394f65" text-anchor="middle">nginx · PHP-FPM</text>
+    <text x="447.5" y="572.5" font-size="18" fill="#394f65" text-anchor="middle">nginx und PHP-FPM</text>
     <rect x="335" y="638" width="225" height="64" rx="9" fill="#ffffff" stroke="#7cae9f" stroke-width="1.5"/>
     <text x="447.5" y="665.0" font-size="21" fill="#172b44" font-weight="700" text-anchor="middle">JSON / CSV</text>
     <text x="447.5" y="689.0" font-size="18" fill="#394f65" text-anchor="middle">Status und Telemetrie</text>
@@ -71,6 +71,5 @@
     <rect x="335" y="821" width="215" height="62" rx="9" fill="#ffffff" stroke="#a2b3c5" stroke-width="1.5"/>
     <text x="442.5" y="847.0" font-size="21" fill="#172b44" font-weight="700" text-anchor="middle">Webbrowser</text>
     <text x="442.5" y="871.0" font-size="18" fill="#394f65" text-anchor="middle">Status und Befehle</text>
-    <text x="27" y="909" font-size="19" fill="#172b44">Pfeile zeigen den Datenfluss.</text>
   </g>
 </svg>
